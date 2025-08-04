@@ -9,6 +9,8 @@ packages = [{ include = "src"}]
 [tool.poetry.dependencies]
 python = "^3.12"
 python-dotenv = "^1.0.1"
+asyncio = "^3.4.3"
+pillow = "^11.3.0"
 
 [tool.poetry.group.dev.dependencies]
 black = "^24.4.2"
